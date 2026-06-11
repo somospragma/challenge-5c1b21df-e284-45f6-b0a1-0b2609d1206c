@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: product-service
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+  main:
+    allow-bean-definition-overriding: true
+
+logging:
+  level:
+    com.ecommerce: DEBUG
+
+server:
+  port: 8080
